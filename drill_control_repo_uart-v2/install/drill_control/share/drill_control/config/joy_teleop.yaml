@@ -1,0 +1,15 @@
+joy_teleop_node:
+  ros__parameters:
+    deadman_button: 4          # LB
+    estop_button: 1            # B (red)
+    stop_all_button: 2         # X (blue)
+    bts_start_button: 7        # Start
+    bts_stop_button: 6         # Back / Select
+    bts_forward_button: 0      # A (green)
+    bts_reverse_button: 3      # Y (yellow)
+    auto_cycle_button: 5       # RB (with deadman)
+    axis1_vertical_axis: 1     # Left stick Y
+    axis2_vertical_axis: 4     # Right stick Y
+    axis_deadzone: 0.35
+    default_feed_sec: 3.0
+    default_retract_sec: 3.0

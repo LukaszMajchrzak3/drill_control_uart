@@ -1,0 +1,509 @@
+[0.000000] (-) TimerEvent: {}
+[0.000195] (drill_control) JobQueued: {'identifier': 'drill_control', 'dependencies': OrderedDict()}
+[0.000340] (drill_control) JobStarted: {'identifier': 'drill_control'}
+[0.008734] (drill_control) JobProgress: {'identifier': 'drill_control', 'progress': 'cmake'}
+[0.008861] (drill_control) Command: {'cmd': ['/usr/bin/cmake', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/drill_control', '-DCMAKE_INSTALL_PREFIX=/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control'], 'cwd': '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lucasm'), ('LC_TIME', 'pl_PL.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/lucasm'), ('OLDPWD', '/home/lucasm/Desktop/PUTLunarTeam'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pl_PL.UTF-8'), ('SYSTEMD_EXEC_PID', '1742'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lucasm'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lucasm'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lucasm:@/tmp/.ICE-unix/1702,unix/lucasm:/tmp/.ICE-unix/1702'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pl_PL.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/55801231_08ab_45ec_9408_4cd08fd0a51c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pl_PL.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P4Q7Z3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.126'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pl_PL.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('LC_MEASUREMENT', 'pl_PL.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/opt/ros/humble/share'), ('LC_IDENTIFICATION', 'pl_PL.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pl_PL.UTF-8'), ('LC_PAPER', 'pl_PL.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control:/opt/ros/humble')]), 'shell': False}
+[0.046668] (drill_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.083652] (drill_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.088502] (drill_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099856] (-) TimerEvent: {}
+[0.135639] (drill_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.140352] (drill_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.140445] (drill_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.140662] (drill_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.142592] (drill_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199477] (drill_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.199910] (-) TimerEvent: {}
+[0.204342] (drill_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.204481] (drill_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.204802] (drill_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.206670] (drill_control) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300004] (-) TimerEvent: {}
+[0.303646] (drill_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.372323] (drill_control) StdoutLine: {'line': b'-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.400134] (-) TimerEvent: {}
+[0.418399] (drill_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.426717] (drill_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.439568] (drill_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.457978] (drill_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.481908] (drill_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500301] (-) TimerEvent: {}
+[0.534021] (drill_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.536201] (drill_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.600403] (-) TimerEvent: {}
+[0.606957] (drill_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.629232] (drill_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.677819] (drill_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.690970] (drill_control) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.700516] (-) TimerEvent: {}
+[0.754944] (drill_control) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.755473] (drill_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.800605] (-) TimerEvent: {}
+[0.815274] (drill_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.817819] (drill_control) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.853491] (drill_control) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.10 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[0.879337] (drill_control) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.900703] (-) TimerEvent: {}
+[0.902037] (drill_control) StdoutLine: {'line': b'-- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[0.909393] (drill_control) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.000788] (-) TimerEvent: {}
+[1.101021] (-) TimerEvent: {}
+[1.120060] (drill_control) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.201140] (-) TimerEvent: {}
+[1.301388] (-) TimerEvent: {}
+[1.362142] (drill_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.401487] (-) TimerEvent: {}
+[1.455326] (drill_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.470070] (drill_control) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.471519] (drill_control) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.488731] (drill_control) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.488904] (drill_control) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.488961] (drill_control) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.489013] (drill_control) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.501563] (-) TimerEvent: {}
+[1.502931] (drill_control) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.541976] (drill_control) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.573793] (drill_control) StdoutLine: {'line': b'-- Generating done\n'}
+[1.576761] (drill_control) StdoutLine: {'line': b'-- Build files have been written to: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control\n'}
+[1.586151] (drill_control) CommandEnded: {'returncode': 0}
+[1.586629] (drill_control) JobProgress: {'identifier': 'drill_control', 'progress': 'build'}
+[1.587116] (drill_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control', '--', '-j12', '-l12'], 'cwd': '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lucasm'), ('LC_TIME', 'pl_PL.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/lucasm'), ('OLDPWD', '/home/lucasm/Desktop/PUTLunarTeam'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pl_PL.UTF-8'), ('SYSTEMD_EXEC_PID', '1742'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lucasm'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lucasm'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lucasm:@/tmp/.ICE-unix/1702,unix/lucasm:/tmp/.ICE-unix/1702'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pl_PL.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/55801231_08ab_45ec_9408_4cd08fd0a51c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pl_PL.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P4Q7Z3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.126'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pl_PL.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('LC_MEASUREMENT', 'pl_PL.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/opt/ros/humble/share'), ('LC_IDENTIFICATION', 'pl_PL.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pl_PL.UTF-8'), ('LC_PAPER', 'pl_PL.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control:/opt/ros/humble')]), 'shell': False}
+[1.601683] (-) TimerEvent: {}
+[1.617274] (drill_control) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.624881] (drill_control) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.631248] (drill_control) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_copy_drill_control\n'}
+[1.701803] (-) TimerEvent: {}
+[1.802159] (-) TimerEvent: {}
+[1.902488] (-) TimerEvent: {}
+[1.907806] (drill_control) StdoutLine: {'line': b'running egg_info\n'}
+[1.908119] (drill_control) StdoutLine: {'line': b'creating drill_control.egg-info\n'}
+[1.908301] (drill_control) StdoutLine: {'line': b'writing drill_control.egg-info/PKG-INFO\n'}
+[1.908418] (drill_control) StdoutLine: {'line': b'writing dependency_links to drill_control.egg-info/dependency_links.txt\n'}
+[1.908524] (drill_control) StdoutLine: {'line': b'writing top-level names to drill_control.egg-info/top_level.txt\n'}
+[1.908758] (drill_control) StdoutLine: {'line': b"writing manifest file 'drill_control.egg-info/SOURCES.txt'\n"}
+[1.911374] (drill_control) StdoutLine: {'line': b"reading manifest file 'drill_control.egg-info/SOURCES.txt'\n"}
+[1.911934] (drill_control) StdoutLine: {'line': b"writing manifest file 'drill_control.egg-info/SOURCES.txt'\n"}
+[1.942342] (drill_control) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_build_drill_control_egg\n'}
+[2.002655] (-) TimerEvent: {}
+[2.102880] (-) TimerEvent: {}
+[2.143272] (drill_control) StdoutLine: {'line': b'[  3%] Built target drill_control__cpp\n'}
+[2.162661] (drill_control) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.163048] (drill_control) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.163166] (drill_control) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.200254] (drill_control) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_generator_c.dir/rosidl_generator_c/drill_control/msg/detail/drill_status__functions.c.o\x1b[0m\n'}
+[2.201322] (drill_control) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_generator_c.dir/rosidl_generator_c/drill_control/srv/detail/send_raw_command__functions.c.o\x1b[0m\n'}
+[2.201886] (drill_control) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_generator_c.dir/rosidl_generator_c/drill_control/action/detail/drill_cycle__functions.c.o\x1b[0m\n'}
+[2.202987] (-) TimerEvent: {}
+[2.303353] (-) TimerEvent: {}
+[2.360681] (drill_control) StdoutLine: {'line': b'[ 17%] \x1b[32m\x1b[1mLinking C shared library libdrill_control__rosidl_generator_c.so\x1b[0m\n'}
+[2.403473] (-) TimerEvent: {}
+[2.408803] (drill_control) StdoutLine: {'line': b'[ 17%] Built target drill_control__rosidl_generator_c\n'}
+[2.423543] (drill_control) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.424149] (drill_control) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.424385] (drill_control) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.503666] (-) TimerEvent: {}
+[2.604262] (-) TimerEvent: {}
+[2.697394] (drill_control) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drill_control/msg/drill_status__type_support.cpp.o\x1b[0m\n'}
+[2.704855] (drill_control) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drill_control/action/drill_cycle__type_support.cpp.o\x1b[0m\n'}
+[2.705286] (-) TimerEvent: {}
+[2.717587] (drill_control) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drill_control/srv/send_raw_command__type_support.cpp.o\x1b[0m\n'}
+[2.806763] (-) TimerEvent: {}
+[2.907375] (-) TimerEvent: {}
+[2.999277] (drill_control) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drill_control/msg/detail/drill_status__type_support.cpp.o\x1b[0m\n'}
+[3.008709] (-) TimerEvent: {}
+[3.038232] (drill_control) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drill_control/srv/detail/send_raw_command__type_support.cpp.o\x1b[0m\n'}
+[3.042886] (drill_control) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drill_control/action/detail/drill_cycle__type_support.cpp.o\x1b[0m\n'}
+[3.097896] (drill_control) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drill_control/msg/detail/dds_fastrtps/drill_status__type_support.cpp.o\x1b[0m\n'}
+[3.103309] (drill_control) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drill_control/srv/detail/dds_fastrtps/send_raw_command__type_support.cpp.o\x1b[0m\n'}
+[3.106540] (drill_control) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drill_control/action/detail/dds_fastrtps/drill_cycle__type_support.cpp.o\x1b[0m\n'}
+[3.109482] (-) TimerEvent: {}
+[3.212068] (-) TimerEvent: {}
+[3.314027] (-) TimerEvent: {}
+[3.360964] (drill_control) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/drill_control/msg/drill_status__type_support.cpp.o\x1b[0m\n'}
+[3.375288] (drill_control) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/drill_control/srv/send_raw_command__type_support.cpp.o\x1b[0m\n'}
+[3.403748] (drill_control) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/drill_control/action/drill_cycle__type_support.cpp.o\x1b[0m\n'}
+[3.416843] (-) TimerEvent: {}
+[3.517435] (-) TimerEvent: {}
+[3.519674] (drill_control) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drill_control/msg/detail/drill_status__type_support.c.o\x1b[0m\n'}
+[3.525834] (drill_control) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drill_control/srv/detail/send_raw_command__type_support.c.o\x1b[0m\n'}
+[3.531368] (drill_control) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drill_control/action/detail/drill_cycle__type_support.c.o\x1b[0m\n'}
+[3.539672] (drill_control) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libdrill_control__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.617755] (-) TimerEvent: {}
+[3.665217] (drill_control) StdoutLine: {'line': b'[ 54%] Built target drill_control__rosidl_typesupport_c\n'}
+[3.682746] (drill_control) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking C shared library libdrill_control__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.717817] (-) TimerEvent: {}
+[3.728462] (drill_control) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drill_control/srv/detail/send_raw_command__type_support_c.cpp.o\x1b[0m\n'}
+[3.740801] (drill_control) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drill_control/msg/detail/drill_status__type_support_c.cpp.o\x1b[0m\n'}
+[3.747861] (drill_control) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drill_control/action/detail/drill_cycle__type_support_c.cpp.o\x1b[0m\n'}
+[3.798771] (drill_control) StdoutLine: {'line': b'[ 62%] Built target drill_control__rosidl_typesupport_introspection_c\n'}
+[3.823783] (-) TimerEvent: {}
+[3.924390] (-) TimerEvent: {}
+[3.985157] (drill_control) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libdrill_control__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[4.024541] (-) TimerEvent: {}
+[4.089899] (drill_control) StdoutLine: {'line': b'[ 64%] Built target drill_control__rosidl_typesupport_cpp\n'}
+[4.124763] (-) TimerEvent: {}
+[4.142143] (drill_control) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/joy_teleop_node.dir/src/joy_teleop_node.cpp.o\x1b[0m\n'}
+[4.162370] (drill_control) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/drill_driver_node.dir/src/drill_driver_node.cpp.o\x1b[0m\n'}
+[4.226861] (-) TimerEvent: {}
+[4.327929] (-) TimerEvent: {}
+[4.425446] (drill_control) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libdrill_control__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[4.428215] (-) TimerEvent: {}
+[4.458796] (drill_control) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libdrill_control__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[4.528429] (-) TimerEvent: {}
+[4.619148] (drill_control) StdoutLine: {'line': b'[ 72%] Built target drill_control__rosidl_typesupport_fastrtps_cpp\n'}
+[4.628587] (-) TimerEvent: {}
+[4.688575] (drill_control) StdoutLine: {'line': b'[ 72%] Built target drill_control__rosidl_typesupport_introspection_cpp\n'}
+[4.710932] (drill_control) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libdrill_control__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.728692] (-) TimerEvent: {}
+[4.795259] (drill_control) StdoutLine: {'line': b'[ 74%] Built target drill_control__rosidl_typesupport_fastrtps_c\n'}
+[4.817488] (drill_control) StdoutLine: {'line': b'[ 74%] Built target drill_control\n'}
+[4.828847] (-) TimerEvent: {}
+[4.839588] (drill_control) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[4.929019] (-) TimerEvent: {}
+[5.029632] (-) TimerEvent: {}
+[5.130281] (-) TimerEvent: {}
+[5.230821] (-) TimerEvent: {}
+[5.331308] (-) TimerEvent: {}
+[5.431776] (-) TimerEvent: {}
+[5.532540] (-) TimerEvent: {}
+[5.633256] (-) TimerEvent: {}
+[5.733865] (-) TimerEvent: {}
+[5.834280] (-) TimerEvent: {}
+[5.937452] (-) TimerEvent: {}
+[6.038122] (-) TimerEvent: {}
+[6.138729] (-) TimerEvent: {}
+[6.239196] (-) TimerEvent: {}
+[6.339619] (-) TimerEvent: {}
+[6.439939] (-) TimerEvent: {}
+[6.446749] (drill_control) StdoutLine: {'line': b'[ 76%] Built target drill_control__py\n'}
+[6.471311] (drill_control) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_generator_py.dir/rosidl_generator_py/drill_control/action/_drill_cycle_s.c.o\x1b[0m\n'}
+[6.471713] (drill_control) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_generator_py.dir/rosidl_generator_py/drill_control/msg/_drill_status_s.c.o\x1b[0m\n'}
+[6.472155] (drill_control) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_generator_py.dir/rosidl_generator_py/drill_control/srv/_send_raw_command_s.c.o\x1b[0m\n'}
+[6.540110] (-) TimerEvent: {}
+[6.640546] (-) TimerEvent: {}
+[6.657548] (drill_control) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/drill_control/libdrill_control__rosidl_generator_py.so\x1b[0m\n'}
+[6.707080] (drill_control) StdoutLine: {'line': b'[ 84%] Built target drill_control__rosidl_generator_py\n'}
+[6.731455] (drill_control) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/drill_control/_drill_control_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.731910] (drill_control) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/drill_control/_drill_control_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[6.732081] (drill_control) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/drill_control/_drill_control_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[6.740676] (-) TimerEvent: {}
+[6.841049] (-) TimerEvent: {}
+[6.875903] (drill_control) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.877057] (drill_control) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.879174] (drill_control) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.926074] (drill_control) StdoutLine: {'line': b'[ 96%] Built target drill_control__rosidl_typesupport_c__pyext\n'}
+[6.931589] (drill_control) StdoutLine: {'line': b'[ 96%] Built target drill_control__rosidl_typesupport_introspection_c__pyext\n'}
+[6.931827] (drill_control) StdoutLine: {'line': b'[ 96%] Built target drill_control__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.941156] (-) TimerEvent: {}
+[7.041497] (-) TimerEvent: {}
+[7.141832] (-) TimerEvent: {}
+[7.242167] (-) TimerEvent: {}
+[7.342507] (-) TimerEvent: {}
+[7.442832] (-) TimerEvent: {}
+[7.543209] (-) TimerEvent: {}
+[7.643603] (-) TimerEvent: {}
+[7.743986] (-) TimerEvent: {}
+[7.844354] (-) TimerEvent: {}
+[7.944713] (-) TimerEvent: {}
+[8.045053] (-) TimerEvent: {}
+[8.145379] (-) TimerEvent: {}
+[8.245722] (-) TimerEvent: {}
+[8.346154] (-) TimerEvent: {}
+[8.446722] (-) TimerEvent: {}
+[8.547253] (-) TimerEvent: {}
+[8.647698] (-) TimerEvent: {}
+[8.747950] (-) TimerEvent: {}
+[8.848203] (-) TimerEvent: {}
+[8.948466] (-) TimerEvent: {}
+[9.048715] (-) TimerEvent: {}
+[9.148963] (-) TimerEvent: {}
+[9.249248] (-) TimerEvent: {}
+[9.349562] (-) TimerEvent: {}
+[9.449821] (-) TimerEvent: {}
+[9.550114] (-) TimerEvent: {}
+[9.650383] (-) TimerEvent: {}
+[9.750653] (-) TimerEvent: {}
+[9.850817] (-) TimerEvent: {}
+[9.950976] (-) TimerEvent: {}
+[10.051184] (-) TimerEvent: {}
+[10.151468] (-) TimerEvent: {}
+[10.251743] (-) TimerEvent: {}
+[10.351890] (-) TimerEvent: {}
+[10.452084] (-) TimerEvent: {}
+[10.552306] (-) TimerEvent: {}
+[10.652484] (-) TimerEvent: {}
+[10.752624] (-) TimerEvent: {}
+[10.852755] (-) TimerEvent: {}
+[10.952891] (-) TimerEvent: {}
+[11.053059] (-) TimerEvent: {}
+[11.153284] (-) TimerEvent: {}
+[11.253475] (-) TimerEvent: {}
+[11.353691] (-) TimerEvent: {}
+[11.453903] (-) TimerEvent: {}
+[11.554159] (-) TimerEvent: {}
+[11.654356] (-) TimerEvent: {}
+[11.754574] (-) TimerEvent: {}
+[11.854755] (-) TimerEvent: {}
+[11.954978] (-) TimerEvent: {}
+[12.055187] (-) TimerEvent: {}
+[12.155442] (-) TimerEvent: {}
+[12.255677] (-) TimerEvent: {}
+[12.355955] (-) TimerEvent: {}
+[12.456213] (-) TimerEvent: {}
+[12.556506] (-) TimerEvent: {}
+[12.656754] (-) TimerEvent: {}
+[12.757037] (-) TimerEvent: {}
+[12.857284] (-) TimerEvent: {}
+[12.919285] (drill_control) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable joy_teleop_node\x1b[0m\n'}
+[12.957388] (-) TimerEvent: {}
+[13.057700] (-) TimerEvent: {}
+[13.157966] (-) TimerEvent: {}
+[13.258243] (-) TimerEvent: {}
+[13.296460] (drill_control) StdoutLine: {'line': b'[ 98%] Built target joy_teleop_node\n'}
+[13.358335] (-) TimerEvent: {}
+[13.458609] (-) TimerEvent: {}
+[13.558880] (-) TimerEvent: {}
+[13.659117] (-) TimerEvent: {}
+[13.759356] (-) TimerEvent: {}
+[13.859566] (-) TimerEvent: {}
+[13.959705] (-) TimerEvent: {}
+[14.059862] (-) TimerEvent: {}
+[14.160062] (-) TimerEvent: {}
+[14.260271] (-) TimerEvent: {}
+[14.360509] (-) TimerEvent: {}
+[14.460689] (-) TimerEvent: {}
+[14.483514] (drill_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable drill_driver_node\x1b[0m\n'}
+[14.560776] (-) TimerEvent: {}
+[14.661105] (-) TimerEvent: {}
+[14.761447] (-) TimerEvent: {}
+[14.858718] (drill_control) StdoutLine: {'line': b'[100%] Built target drill_driver_node\n'}
+[14.861533] (-) TimerEvent: {}
+[14.867893] (drill_control) CommandEnded: {'returncode': 0}
+[14.938233] (drill_control) JobProgress: {'identifier': 'drill_control', 'progress': 'install'}
+[14.944529] (drill_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control'], 'cwd': '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lucasm'), ('LC_TIME', 'pl_PL.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/libphidget22/lib:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/lucasm'), ('OLDPWD', '/home/lucasm/Desktop/PUTLunarTeam'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pl_PL.UTF-8'), ('SYSTEMD_EXEC_PID', '1742'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lucasm'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lucasm'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lucasm:@/tmp/.ICE-unix/1702,unix/lucasm:/tmp/.ICE-unix/1702'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pl_PL.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/55801231_08ab_45ec_9408_4cd08fd0a51c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pl_PL.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P4Q7Z3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.126'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pl_PL.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('LC_MEASUREMENT', 'pl_PL.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/opt/ros/humble/share'), ('LC_IDENTIFICATION', 'pl_PL.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pl_PL.UTF-8'), ('LC_PAPER', 'pl_PL.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart/install/drill_control:/opt/ros/humble')]), 'shell': False}
+[14.950820] (drill_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[14.951010] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/rosidl_interfaces/drill_control\n'}
+[14.951165] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control\n'}
+[14.951268] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action\n'}
+[14.951360] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail\n'}
+[14.951440] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__functions.h\n'}
+[14.951542] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__type_support.h\n'}
+[14.951646] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__functions.c\n'}
+[14.951778] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__struct.h\n'}
+[14.951864] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/drill_cycle.h\n'}
+[14.951946] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg\n'}
+[14.952025] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_generator_c__visibility_control.h\n'}
+[14.952106] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail\n'}
+[14.952178] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__struct.h\n'}
+[14.952266] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__functions.h\n'}
+[14.952354] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__type_support.h\n'}
+[14.952439] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__functions.c\n'}
+[14.952528] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/drill_status.h\n'}
+[14.952609] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv\n'}
+[14.952707] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail\n'}
+[14.952787] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__struct.h\n'}
+[14.952868] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__type_support.h\n'}
+[14.952952] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__functions.c\n'}
+[14.953047] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__functions.h\n'}
+[14.953146] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/send_raw_command.h\n'}
+[14.953293] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/library_path.sh\n'}
+[14.953399] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/library_path.dsv\n'}
+[14.953617] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_c.so\n'}
+[14.953877] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_c.so" to ""\n'}
+[14.953970] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control\n'}
+[14.954053] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action\n'}
+[14.954115] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail\n'}
+[14.954198] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_fastrtps_c.h\n'}
+[14.954278] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg\n'}
+[14.954353] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[14.954433] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail\n'}
+[14.954507] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_fastrtps_c.h\n'}
+[14.954568] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv\n'}
+[14.954649] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail\n'}
+[14.954728] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_fastrtps_c.h\n'}
+[14.954792] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_c.so\n'}
+[14.954901] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[14.954992] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control\n'}
+[14.955075] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action\n'}
+[14.955139] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail\n'}
+[14.955216] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__traits.hpp\n'}
+[14.955280] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__struct.hpp\n'}
+[14.955357] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__builder.hpp\n'}
+[14.955433] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/drill_cycle.hpp\n'}
+[14.955508] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg\n'}
+[14.955592] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail\n'}
+[14.955669] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__builder.hpp\n'}
+[14.955745] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__traits.hpp\n'}
+[14.955834] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__struct.hpp\n'}
+[14.955924] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/drill_status.hpp\n'}
+[14.956017] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv\n'}
+[14.956111] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/send_raw_command.hpp\n'}
+[14.956206] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail\n'}
+[14.956281] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__struct.hpp\n'}
+[14.956373] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__builder.hpp\n'}
+[14.956462] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__traits.hpp\n'}
+[14.956566] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control\n'}
+[14.956676] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action\n'}
+[14.956778] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail\n'}
+[14.956863] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.956958] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/dds_fastrtps\n'}
+[14.957044] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg\n'}
+[14.957129] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail\n'}
+[14.957219] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.957313] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/dds_fastrtps\n'}
+[14.957399] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[14.957486] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv\n'}
+[14.957558] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail\n'}
+[14.957652] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.957752] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/dds_fastrtps\n'}
+[14.957827] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_cpp.so\n'}
+[14.957979] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[14.958085] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control\n'}
+[14.958186] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action\n'}
+[14.958267] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail\n'}
+[14.958354] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__type_support.c\n'}
+[14.958454] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_introspection_c.h\n'}
+[14.958546] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg\n'}
+[14.958638] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail\n'}
+[14.958763] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__type_support.c\n'}
+[14.958850] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_introspection_c.h\n'}
+[14.958947] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[14.959035] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv\n'}
+[14.959109] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail\n'}
+[14.959183] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_introspection_c.h\n'}
+[14.959285] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__type_support.c\n'}
+[14.959356] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_c.so\n'}
+[14.959567] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_c.so" to ""\n'}
+[14.959672] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_c.so\n'}
+[14.959907] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_c.so" to ""\n'}
+[14.960015] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control\n'}
+[14.960115] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action\n'}
+[14.960204] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail\n'}
+[14.960283] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.960391] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__type_support.cpp\n'}
+[14.960479] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg\n'}
+[14.960567] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail\n'}
+[14.960648] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.960762] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__type_support.cpp\n'}
+[14.960836] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv\n'}
+[14.960928] (drill_control) StdoutLine: {'line': b'-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail\n'}
+[14.960999] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__type_support.cpp\n'}
+[14.961072] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.961168] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_cpp.so\n'}
+[14.961496] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[14.961604] (-) TimerEvent: {}
+[14.961724] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_cpp.so\n'}
+[14.961892] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_cpp.so" to ""\n'}
+[14.961987] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/pythonpath.sh\n'}
+[14.962112] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/pythonpath.dsv\n'}
+[14.962247] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info\n'}
+[14.962409] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[14.962516] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[14.962616] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[14.962729] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[14.962931] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control\n'}
+[14.963036] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/_drill_control_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[14.963162] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/__init__.py\n'}
+[14.963258] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/_drill_control_s.ep.rosidl_typesupport_c.c\n'}
+[14.963392] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action\n'}
+[14.963483] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/__init__.py\n'}
+[14.963587] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/_drill_cycle_s.c\n'}
+[14.963722] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/_drill_cycle.py\n'}
+[14.963858] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[14.964010] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/_drill_control_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[14.964156] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg\n'}
+[14.964253] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/__init__.py\n'}
+[14.964350] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/_drill_status_s.c\n'}
+[14.964453] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/_drill_status.py\n'}
+[14.964580] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/libdrill_control__rosidl_generator_py.so\n'}
+[14.964901] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[14.965040] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[14.965175] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv\n'}
+[14.965296] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/__init__.py\n'}
+[14.965410] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/_send_raw_command_s.c\n'}
+[14.965514] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/_send_raw_command.py\n'}
+[14.996681] (drill_control) StdoutLine: {'line': b"Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control'...\n"}
+[14.996864] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/__init__.py'...\n"}
+[14.996941] (drill_control) StdoutLine: {'line': b"Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action'...\n"}
+[14.997007] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/__init__.py'...\n"}
+[14.997073] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/_drill_cycle.py'...\n"}
+[14.997135] (drill_control) StdoutLine: {'line': b"Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg'...\n"}
+[14.997204] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/__init__.py'...\n"}
+[14.997270] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/_drill_status.py'...\n"}
+[14.997336] (drill_control) StdoutLine: {'line': b"Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv'...\n"}
+[14.997397] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/__init__.py'...\n"}
+[14.997454] (drill_control) StdoutLine: {'line': b"Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/_send_raw_command.py'...\n"}
+[15.000630] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.000786] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[15.000879] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.001147] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[15.001267] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.001528] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[15.001624] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_py.so\n'}
+[15.001881] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_py.so" to ""\n'}
+[15.002089] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/msg/DrillStatus.idl\n'}
+[15.002174] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand.idl\n'}
+[15.002224] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/action/DrillCycle.idl\n'}
+[15.002288] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/msg/DrillStatus.msg\n'}
+[15.002339] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand.srv\n'}
+[15.002407] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand_Request.msg\n'}
+[15.002580] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand_Response.msg\n'}
+[15.002689] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/action/DrillCycle.action\n'}
+[15.002766] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/drill_driver_node\n'}
+[15.005828] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/drill_driver_node" to ""\n'}
+[15.005918] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/joy_teleop_node\n'}
+[15.008162] (drill_control) StdoutLine: {'line': b'-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/joy_teleop_node" to ""\n'}
+[15.008280] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/stm32_virtual_emulator.py\n'}
+[15.008342] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/setup_virtual_uart.sh\n'}
+[15.008388] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/test_uart_protocol.sh\n'}
+[15.008432] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/launch\n'}
+[15.008521] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/launch/drill_bringup.launch.py\n'}
+[15.008583] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/launch/drill_sim.launch.py\n'}
+[15.008627] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/config\n'}
+[15.008726] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/config/drill_params.yaml\n'}
+[15.008773] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/config/joy_teleop.yaml\n'}
+[15.008827] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/docs\n'}
+[15.008868] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/docs/ICD_DRILL_v1.0.md\n'}
+[15.008910] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/package_run_dependencies/drill_control\n'}
+[15.008971] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/parent_prefix_path/drill_control\n'}
+[15.009013] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/ament_prefix_path.sh\n'}
+[15.009068] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/ament_prefix_path.dsv\n'}
+[15.009132] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/path.sh\n'}
+[15.009210] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/path.dsv\n'}
+[15.009295] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.bash\n'}
+[15.009378] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.sh\n'}
+[15.009460] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.zsh\n'}
+[15.009543] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.dsv\n'}
+[15.009622] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/package.dsv\n'}
+[15.009769] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/packages/drill_control\n'}
+[15.009883] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_cExport.cmake\n'}
+[15.009973] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_cExport-noconfig.cmake\n'}
+[15.010069] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[15.010151] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[15.010241] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_cppExport.cmake\n'}
+[15.010334] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[15.010415] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[15.010501] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cExport.cmake\n'}
+[15.010587] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[15.010700] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cExport.cmake\n'}
+[15.010801] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[15.010901] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[15.010987] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[15.011084] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cppExport.cmake\n'}
+[15.011173] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[15.011265] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_pyExport.cmake\n'}
+[15.011356] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_pyExport-noconfig.cmake\n'}
+[15.011441] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/rosidl_cmake-extras.cmake\n'}
+[15.011529] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[15.011626] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[15.011727] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[15.011820] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[15.011900] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[15.011972] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[15.012072] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_controlConfig.cmake\n'}
+[15.012134] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_controlConfig-version.cmake\n'}
+[15.012208] (drill_control) StdoutLine: {'line': b'-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/package.xml\n'}
+[15.016070] (drill_control) CommandEnded: {'returncode': 0}
+[15.061747] (-) TimerEvent: {}
+[15.115618] (drill_control) JobEnded: {'identifier': 'drill_control', 'rc': 0}
+[15.116100] (-) EventReactorShutdown: {}

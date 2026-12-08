@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from drill_control/action/DrillCycle.action
+// generated code does not contain a copyright notice
+
+
+module drill_control {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct DrillCycle_Goal {
+      float feed_duration_sec;
+
+      float retract_duration_sec;
+
+      boolean use_axis2;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct DrillCycle_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct DrillCycle_Feedback {
+      string current_phase;
+
+      float elapsed_sec;
+    };
+  };
+};

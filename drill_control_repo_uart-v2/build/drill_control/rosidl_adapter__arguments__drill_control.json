@@ -1,0 +1,8 @@
+{
+  "package_name": "drill_control",
+  "non_idl_tuples": [
+    "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/drill_control:msg/DrillStatus.msg",
+    "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/drill_control:srv/SendRawCommand.srv",
+    "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/drill_control:action/DrillCycle.action"
+  ]
+}

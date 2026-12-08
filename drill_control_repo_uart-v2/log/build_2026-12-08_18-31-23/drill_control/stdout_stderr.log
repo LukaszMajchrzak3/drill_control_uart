@@ -1,0 +1,345 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_action: 16.0.10 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/build/drill_control
+[  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  3%] Built target ament_cmake_python_copy_drill_control
+running egg_info
+creating drill_control.egg-info
+writing drill_control.egg-info/PKG-INFO
+writing dependency_links to drill_control.egg-info/dependency_links.txt
+writing top-level names to drill_control.egg-info/top_level.txt
+writing manifest file 'drill_control.egg-info/SOURCES.txt'
+reading manifest file 'drill_control.egg-info/SOURCES.txt'
+writing manifest file 'drill_control.egg-info/SOURCES.txt'
+[  3%] Built target ament_cmake_python_build_drill_control_egg
+[  3%] Built target drill_control__cpp
+[  5%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[  9%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[  9%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 11%] [32mBuilding C object CMakeFiles/drill_control__rosidl_generator_c.dir/rosidl_generator_c/drill_control/msg/detail/drill_status__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/drill_control__rosidl_generator_c.dir/rosidl_generator_c/drill_control/srv/detail/send_raw_command__functions.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/drill_control__rosidl_generator_c.dir/rosidl_generator_c/drill_control/action/detail/drill_cycle__functions.c.o[0m
+[ 17%] [32m[1mLinking C shared library libdrill_control__rosidl_generator_c.so[0m
+[ 17%] Built target drill_control__rosidl_generator_c
+[ 19%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drill_control/msg/drill_status__type_support.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drill_control/action/drill_cycle__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/drill_control/srv/send_raw_command__type_support.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drill_control/msg/detail/drill_status__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drill_control/srv/detail/send_raw_command__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/drill_control/action/detail/drill_cycle__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drill_control/msg/detail/dds_fastrtps/drill_status__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drill_control/srv/detail/dds_fastrtps/send_raw_command__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/drill_control/action/detail/dds_fastrtps/drill_cycle__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/drill_control/msg/drill_status__type_support.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/drill_control/srv/send_raw_command__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/drill_control/action/drill_cycle__type_support.cpp.o[0m
+[ 49%] [32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drill_control/msg/detail/drill_status__type_support.c.o[0m
+[ 50%] [32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drill_control/srv/detail/send_raw_command__type_support.c.o[0m
+[ 52%] [32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/drill_control/action/detail/drill_cycle__type_support.c.o[0m
+[ 54%] [32m[1mLinking CXX shared library libdrill_control__rosidl_typesupport_c.so[0m
+[ 54%] Built target drill_control__rosidl_typesupport_c
+[ 56%] [32m[1mLinking C shared library libdrill_control__rosidl_typesupport_introspection_c.so[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drill_control/srv/detail/send_raw_command__type_support_c.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drill_control/msg/detail/drill_status__type_support_c.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/drill_control/action/detail/drill_cycle__type_support_c.cpp.o[0m
+[ 62%] Built target drill_control__rosidl_typesupport_introspection_c
+[ 64%] [32m[1mLinking CXX shared library libdrill_control__rosidl_typesupport_cpp.so[0m
+[ 64%] Built target drill_control__rosidl_typesupport_cpp
+[ 66%] [32mBuilding CXX object CMakeFiles/joy_teleop_node.dir/src/joy_teleop_node.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/drill_driver_node.dir/src/drill_driver_node.cpp.o[0m
+[ 70%] [32m[1mLinking CXX shared library libdrill_control__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 72%] [32m[1mLinking CXX shared library libdrill_control__rosidl_typesupport_introspection_cpp.so[0m
+[ 72%] Built target drill_control__rosidl_typesupport_fastrtps_cpp
+[ 72%] Built target drill_control__rosidl_typesupport_introspection_cpp
+[ 74%] [32m[1mLinking CXX shared library libdrill_control__rosidl_typesupport_fastrtps_c.so[0m
+[ 74%] Built target drill_control__rosidl_typesupport_fastrtps_c
+[ 74%] Built target drill_control
+[ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 76%] Built target drill_control__py
+[ 78%] [32mBuilding C object CMakeFiles/drill_control__rosidl_generator_py.dir/rosidl_generator_py/drill_control/action/_drill_cycle_s.c.o[0m
+[ 80%] [32mBuilding C object CMakeFiles/drill_control__rosidl_generator_py.dir/rosidl_generator_py/drill_control/msg/_drill_status_s.c.o[0m
+[ 82%] [32mBuilding C object CMakeFiles/drill_control__rosidl_generator_py.dir/rosidl_generator_py/drill_control/srv/_send_raw_command_s.c.o[0m
+[ 84%] [32m[1mLinking C shared library rosidl_generator_py/drill_control/libdrill_control__rosidl_generator_py.so[0m
+[ 84%] Built target drill_control__rosidl_generator_py
+[ 86%] [32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/drill_control/_drill_control_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/drill_control/_drill_control_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/drill_control__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/drill_control/_drill_control_s.ep.rosidl_typesupport_c.c.o[0m
+[ 92%] [32m[1mLinking C shared library rosidl_generator_py/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 94%] [32m[1mLinking C shared library rosidl_generator_py/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 96%] [32m[1mLinking C shared library rosidl_generator_py/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 96%] Built target drill_control__rosidl_typesupport_c__pyext
+[ 96%] Built target drill_control__rosidl_typesupport_introspection_c__pyext
+[ 96%] Built target drill_control__rosidl_typesupport_fastrtps_c__pyext
+[ 98%] [32m[1mLinking CXX executable joy_teleop_node[0m
+[ 98%] Built target joy_teleop_node
+[100%] [32m[1mLinking CXX executable drill_driver_node[0m
+[100%] Built target drill_driver_node
+-- Install configuration: ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/rosidl_interfaces/drill_control
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__functions.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__type_support.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__functions.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__struct.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/drill_cycle.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__struct.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__functions.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__type_support.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__functions.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/drill_status.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__struct.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__type_support.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__functions.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__functions.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/send_raw_command.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/library_path.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/library_path.dsv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_c.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__traits.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__struct.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__builder.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/drill_cycle.hpp
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__builder.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__traits.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__struct.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/drill_status.hpp
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/send_raw_command.hpp
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__struct.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__builder.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__traits.hpp
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/dds_fastrtps
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/dds_fastrtps
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/dds_fastrtps
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__type_support.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__type_support.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_introspection_c.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_introspection_c.h
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__type_support.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_c.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/action/detail/drill_cycle__type_support.cpp
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/msg/detail/drill_status__type_support.cpp
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv
+-- Up-to-date: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__type_support.cpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/include/drill_control/drill_control/srv/detail/send_raw_command__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/pythonpath.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/pythonpath.dsv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control-1.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/_drill_control_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/__init__.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/_drill_control_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/__init__.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/_drill_cycle_s.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/_drill_cycle.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/_drill_control_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/__init__.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/_drill_status_s.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/_drill_status.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/libdrill_control__rosidl_generator_py.so
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/__init__.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/_send_raw_command_s.c
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/_send_raw_command.py
+Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/__init__.py'...
+Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/__init__.py'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/action/_drill_cycle.py'...
+Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/__init__.py'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/msg/_drill_status.py'...
+Listing '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/__init__.py'...
+Compiling '/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/srv/_send_raw_command.py'...
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/local/lib/python3.10/dist-packages/drill_control/drill_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_py.so
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/libdrill_control__rosidl_generator_py.so" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/msg/DrillStatus.idl
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand.idl
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/action/DrillCycle.idl
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/msg/DrillStatus.msg
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand.srv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand_Request.msg
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/srv/SendRawCommand_Response.msg
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/action/DrillCycle.action
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/drill_driver_node
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/drill_driver_node" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/joy_teleop_node
+-- Set runtime path of "/home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/joy_teleop_node" to ""
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/stm32_virtual_emulator.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/setup_virtual_uart.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/lib/drill_control/test_uart_protocol.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/launch
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/launch/drill_bringup.launch.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/launch/drill_sim.launch.py
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/config
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/config/drill_params.yaml
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/config/joy_teleop.yaml
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/docs
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/docs/ICD_DRILL_v1.0.md
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/package_run_dependencies/drill_control
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/parent_prefix_path/drill_control
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/ament_prefix_path.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/ament_prefix_path.dsv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/path.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/environment/path.dsv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.bash
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.sh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.zsh
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/local_setup.dsv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/package.dsv
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/ament_index/resource_index/packages/drill_control
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_cExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_cppExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_control__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_pyExport.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/export_drill_control__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_controlConfig.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/cmake/drill_controlConfig-version.cmake
+-- Installing: /home/lucasm/Desktop/PUTLunarTeam/drill_control_repo_uart-v2/install/drill_control/share/drill_control/package.xml
