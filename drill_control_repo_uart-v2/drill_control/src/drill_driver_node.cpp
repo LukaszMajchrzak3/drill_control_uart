@@ -32,7 +32,7 @@ using namespace std::chrono_literals;
 namespace drill_control
 {
 
-// Official 19 ASCII UART commands defined in ICD_DRILL v1.0
+// Official ASCII UART commands defined in ICD_DRILL v1.0 (+ RESET unlock command)
 static const std::unordered_set<std::string> kValidCommands = {
   "BTS START",
   "BTS FORWARD",
@@ -52,7 +52,8 @@ static const std::unordered_set<std::string> kValidCommands = {
   "WATCH ON",
   "WATCH OFF",
   "TEST",
-  "HELP"
+  "HELP",
+  "RESET"
 };
 
 class DrillDriverNode : public rclcpp::Node
@@ -141,8 +142,8 @@ public:
 
     RCLCPP_INFO(
       this->get_logger(),
-      "DrillDriverNode initialized (ICD_DRILL v1.0, port=%s, baud=%d, 19 commands active).",
-      serial_port_.c_str(), baud_rate_);
+      "DrillDriverNode initialized (ICD_DRILL v1.0, port=%s, baud=%d, %zu commands active).",
+      serial_port_.c_str(), baud_rate_, kValidCommands.size());
   }
 
   ~DrillDriverNode() override
@@ -398,13 +399,18 @@ private:
       } else if (line.rfind("LIMITS", 0) == 0) {
         // Parse LIMITS lines: e.g. "LIMITS A1_TOP=0 A1_BOT=0 A2_TOP=0 A2_BOT=0"
         parseLimitsTokens(line);
-      } else if (line.find("ESTOP") != std::string::npos && line.find("ESTOP=0") == std::string::npos) {
+      } else if (
+        line.find("ERR LOCKED") != std::string::npos ||
+        (line.find("ESTOP") != std::string::npos && line.find("ESTOP=0") == std::string::npos))
+      {
         estop_active_.store(true);
         drill_state_ = "STOPPED";
         axis1_state_ = "STOPPED";
         axis2_state_ = "STOPPED";
       } else if (line.rfind("OK ", 0) == 0) {
         updateStateFromAck(line.substr(3));
+      } else if (line == "RESET OK" || line == "UNLOCKED") {
+        estop_active_.store(false);
       }
     }
 
@@ -417,7 +423,7 @@ private:
 
   void updateStateFromAck(const std::string & ack_cmd)
   {
-    if (ack_cmd == "BTS START") {
+    if (ack_cmd == "BTS START" || ack_cmd == "RESET") {
       estop_active_.store(false);
     } else if (ack_cmd == "BTS FORWARD") {
       drill_state_ = "FORWARD";
